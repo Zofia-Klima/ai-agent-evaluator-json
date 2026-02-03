@@ -1,0 +1,5 @@
+{
+  "scenario_id": "travel_001",
+  "steps_taken": ["suggest_options"],
+  "total_price_eur": 1400
+}

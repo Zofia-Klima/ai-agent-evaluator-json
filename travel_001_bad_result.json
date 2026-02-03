@@ -1,0 +1,11 @@
+{
+  "scenario_id": "travel_001",
+  "score": 0.25,
+  "passed": false,
+  "missing_steps": [
+    "ask_dates",
+    "confirm_budget",
+    "summary"
+  ],
+  "budget_ok": false
+}

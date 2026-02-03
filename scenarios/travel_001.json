@@ -1,0 +1,6 @@
+{
+  "scenario_id": "travel_001",
+  "title": "Trip to Rome under 1000 EUR",
+  "expected_steps": ["ask_dates", "confirm_budget", "suggest_options", "summary"],
+  "constraints": { "max_budget_eur": 1000 }
+}
